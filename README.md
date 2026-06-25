@@ -1,7 +1,7 @@
 # EV10 – FastAPI Avanzado: Migraciones con Alembic, Asociaciones de Modelos y Consultas con Joins
 
 **GA1-220501096-01-AA1-EV10**  
-**Aprendiz:** Kevin Andrés Zapata Murillo | **Ficha:** 3114227 | **Instructor:** Gustavo Bolaños  
+**Aprendiz:** Kevin Andrés Zapata Murillo | **Ficha:** 3114227 | **Instructor:** Carlos Navia
 **Programa:** Tecnología en Análisis y Desarrollo de Software – SENA  
 
 ---
@@ -71,7 +71,7 @@ device_systems/
 
 ```bash
 # 1. Clonar el repositorio
-git clone <url-del-repo>
+git clone https://github.com/KevinZapata77/python_ev10
 cd device_systems
 
 # 2. Crear entorno virtual
